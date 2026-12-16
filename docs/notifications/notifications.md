@@ -1,14 +1,14 @@
 # Vectra-Flow — Partnership Notifications
 
-Generated at (UTC): **2026-12-16T03:42:49.746883+00:00**
+Generated at (UTC): **2026-12-16T18:55:38.699049+00:00**
 Total proposals: **1**
 
 ## 1. RFC
 - **Platform:** uniswap_governance
 - **Source URL:** https://gov.uniswap.org/latest
 - **Discovery score:** 0.300
-- **Created at:** 2026-12-16T03:42:49.746464+00:00
-- **Free period ends:** 2026-12-30T03:42:49.746464+00:00
+- **Created at:** 2026-12-16T18:55:38.698709+00:00
+- **Free period ends:** 2026-12-30T18:55:38.698709+00:00
 - **Fee rate (post-free):** 15%
 
 **Snippet:**
