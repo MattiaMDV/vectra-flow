@@ -1,14 +1,14 @@
 # Vectra-Flow — Partnership Notifications
 
-Generated at (UTC): **2026-12-19T14:06:58.293008+00:00**
+Generated at (UTC): **2026-12-20T14:30:49.544576+00:00**
 Total proposals: **1**
 
 ## 1. RFC
 - **Platform:** uniswap_governance
 - **Source URL:** https://gov.uniswap.org/latest
 - **Discovery score:** 0.300
-- **Created at:** 2026-12-19T14:06:58.292475+00:00
-- **Free period ends:** 2027-01-02T14:06:58.292475+00:00
+- **Created at:** 2026-12-20T14:30:49.544247+00:00
+- **Free period ends:** 2027-01-03T14:30:49.544247+00:00
 - **Fee rate (post-free):** 15%
 
 **Snippet:**
@@ -29,7 +29,7 @@ I'm reaching out on behalf of **Vectra-Flow**, an autonomous digital-asset disco
 • Inclusion in our curated 'Undervalued Assets' report distributed to our subscriber network.
 
 **Partnership terms:**
-• **Free for the first 14 days** (until 2027-01-02) — zero cost, full promotional service.
+• **Free for the first 14 days** (until 2027-01-03) — zero cost, full promotional service.
 • After the free period: a **15% revenue-share** on proceeds attributable to the campaign (token sale, funding round, or equivalent). This is the minimum rate; higher tiers unlock additional promotional channels.
 
 **Next steps:**
